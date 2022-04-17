@@ -1,4 +1,4 @@
-1. Divide traffic lights into distinct [lane categories](# "A Lane Category is a combination of lane type, vehicle type, and any other relevant factors, which identify a distinct unit for traffic control.") and [movements](# "A Movement is a combination of direction and source/target carriageway positions which identify a distinct path through an intersection.").
+1. Assign traffic lights to incoming lanes according to [category](# "A Lane Category is a combination of lane type, vehicle type, and any other relevant factors, which identify a distinct unit for traffic control.") and [movement](# "A Movement is a combination of direction and source/target carriageway positions which identify a distinct path through an intersection.").
 
 2. Provide a mechanism to group lights into [phases](# "A phase (US/UK terminology) is a group of lights that are controlled as a single unit. They always have the same state.").
 
